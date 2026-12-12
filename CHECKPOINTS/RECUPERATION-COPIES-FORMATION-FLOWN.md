@@ -1095,664 +1095,134 @@ La transcription ci-dessous est conservée telle que reçue, sans correction ni 
 ```
 
 
-## PARTIE 12/23 — COMPLÉMENTS ALIMENTAIRES : SOURCING, PRICING, CRÉATIFS ET INFLUENCEURS
+## PARTIE 12/23 — Compléments alimentaires : angles marketing, publicité, pricing, créatifs et influenceurs
 
-**Période source :** 05:42:37.878 → 06:14:14.520  
-**Source brute retrouvée :** fichier Tactiq `tactiq-free-transcript-tpOTvEBquHM (1).txt`, lignes 6416 à 6996.  
-**Statut :** transcription récupérée depuis la source Tactiq et insérée ci-dessous. La reconnaissance vocale en darija contient des segments ambigus ; aucune correction linguistique silencieuse n'a été appliquée.
+**Période indiquée dans l'envoi :** 05:42:37 → 06:14:14  
+**Source de la transcription brute :** texte directement transmis par l'utilisateur dans la conversation le 12 décembre 2026.  
+**Statut :** transcription brute reproduite ci-dessous à partir de cet envoi. Les formulations ASR en darija/français/anglais sont conservées sans correction ni traduction dans le bloc brut.
 
 ### 1. Explication détaillée du contenu
 
-**A. Sourcing et production en white label**
-- Le formateur renvoie vers un contact commercial/laboratoire et explique qu'un opérateur peut faire fabriquer un complément par une société tierce, sous sa marque, avec packaging personnalisé.
-- Il présente le white label comme une alternative à l'ouverture d'une usine ou à un investissement industriel lourd.
-- Il évoque une société dont le nom est transcrit phonétiquement « Orali » ; l'orthographe, l'identité juridique, les autorisations et les conditions réelles du prestataire restent à vérifier.
+**A. Choix des angles marketing et adaptation du message**
+- Le formateur conseille de ne pas limiter la communication à une seule promesse ou à un seul angle. Il propose d'identifier plusieurs problèmes/besoins auxquels le complément pourrait être associé, puis de tester les angles qui suscitent le plus d'intérêt.
+- Si un angle devient trop coûteux, il suggère d'en tester un autre plutôt que de conclure immédiatement que le produit ne fonctionne pas.
+- Il recommande de rester prudent dans les vidéos et les pages de vente : ne pas sur-exposer le produit et éviter les formulations agressives ou les promesses absolues. Il donne l'exemple d'une formulation de type « aide à » plutôt que « élimine/guérit ».
+- Les exemples de segments évoqués comprennent notamment les personnes stressées, les professionnels soumis à des délais, les étudiants, les sportifs, les femmes autour de la ménopause et les personnes préoccupées par la fatigue ou le sommeil. Ce sont des pistes de segmentation proposées par le formateur, pas des indications médicales validées.
 
-**B. Recherche d'angles marketing**
-- La démarche proposée consiste à partir des problèmes et situations vécus par les clients plutôt que de communiquer uniquement sur le nom du complément.
-- Exemples évoqués : stress professionnel, sommeil perturbé, fatigue, récupération, sportifs, étudiants, femmes autour de la ménopause et personnes sous pression.
-- Un même produit peut ainsi être présenté à plusieurs segments avec des messages et créations distincts. Le formateur recommande de changer d'angle si le coût d'acquisition augmente, sans nécessairement changer immédiatement de produit.
+**B. Tests TikTok Ads**
+- Le formateur distingue deux objectifs de campagne : génération de prospects (Lead Generation) et conversion.
+- Il propose de comparer les configurations Smart+ et manuelle, et évoque une option Smart+ 2.0 qui devait évoluer au moment de la formation.
+- Il cite un budget de 30 à 40 USD par groupe publicitaire et son exemple de 32 USD. Il recommande plusieurs créations par ensemble de test et indique qu'il préfère Smart+ dans certains cas.
+- Il conseille de tester d'abord les objectifs et les configurations pour déterminer ce qui convient au produit et au parcours de commande. Il mentionne aussi des précautions de configuration du compte et des formulaires pour limiter les blocages, sans fournir ici une procédure technique vérifiable.
+- Ces montants et préférences sont les recommandations du formateur dans son contexte ; ils ne constituent pas des seuils universels ni une garantie de performance.
 
-**C. Création des publicités**
-- Le formateur distingue trois approches : contenu spontané, publicité plus professionnelle et UGC (contenu produit par un créateur).
-- Pour le format spontané, il conseille une prise de parole naturelle, sans sur-exposer le produit.
-- Pour le format professionnel, il évoque un tournage en studio, un intervenant à l'aise face caméra, un script et un montage.
-- Il décrit une structure de script de type problème → solution → action.
-- Il insiste sur les variations : changer l'angle, les images, le script, le décor ou la manière de présenter le problème. L'objectif est de tester plusieurs concepts plutôt que de publier des doublons presque identiques.
-- Il suggère aussi d'adapter la langue et le style de présentation au segment ciblé, notamment avec des créations en français pour une partie du public.
+**C. Calcul du coût publicitaire par commande effectivement livrée**
+- L'exemple du formateur repose sur 100 commandes obtenues et 30 commandes livrées, soit un taux de livraison de 30 %.
+- Il en déduit un coefficient d'environ 100 / 30 = 3,33. Ainsi, si la publicité coûte 2 USD par commande initiale, le coût publicitaire ramené à une commande livrée devient environ 2 × 3,33 = 6,67 USD.
+- Le raisonnement important est de ne pas calculer la rentabilité sur les seules commandes ou les seuls leads : il faut rapporter les dépenses aux commandes réellement livrées et encaissées.
+- Le formateur ajoute ensuite les frais de confirmation/suivi, la livraison et le coût du produit, puis une marge. Les montants dictés en DA dans l'enregistrement comportent des ambiguïtés de transcription et des incohérences d'unités ; ils ne peuvent pas servir directement de grille tarifaire.
+- Le taux de livraison de 30 % est une hypothèse illustrative. Le coefficient doit être recalculé avec le taux réel, en distinguant commandes passées, confirmées, expédiées, livrées, refusées, retournées et payées.
 
-**D. TikTok Ads : objectifs et structure de test**
-- Il oppose les campagnes Lead Generation et Conversion, puis compare Smart+ et la configuration manuelle.
-- Il recommande de tester les deux objectifs pour identifier celui qui convient au produit et au parcours de commande.
-- Il cite un budget indicatif de l'ordre de 30 à 40 USD par groupe publicitaire, avec son exemple personnel de 32 USD. Ce montant est une recommandation du formateur, pas un seuil universel.
-- Il recommande plusieurs créations par test et une configuration suffisamment prudente pour éviter de dépenser trop rapidement avant d'avoir des données exploitables.
-- Il mentionne également des précautions de configuration de compte et de formulaire pour réduire les risques de blocage ; ces conseils techniques ne sont pas validés ici.
+**D. Création des publicités : trois familles de formats**
+- **Format spontané (« ugly ad » dans le vocabulaire marketing)** : vidéo simple, naturelle, peu montée, dans un environnement ordinaire. Le formateur estime que ce format peut être performant parce qu'il paraît authentique et permet une prise de parole directe.
+- **Format professionnel** : tournage en studio ou dans un espace préparé, intervenant à l'aise face caméra, script et montage. Le formateur le présente comme utile pour renforcer la perception de qualité et la confiance.
+- **UGC / créateur** : contenu tourné par un créateur, avec une apparence plus spontanée. Le formateur distingue le créateur du simple intervenant interne et insiste sur l'intérêt de multiplier les variations.
+- Il recommande de varier les images, le décor, le script, l'accroche et l'angle marketing. Deux vidéos qui utilisent le même discours et les mêmes visuels ne constituent pas nécessairement deux tests créatifs suffisamment différents.
+- Il propose une structure de script « problème → solution → action ». Cette structure est un cadre de création, mais les affirmations concernant les bénéfices d'un complément doivent rester conformes aux règles applicables.
+- Il souligne que la personne qui parle doit être naturelle et convaincante. Si le vendeur n'est pas à l'aise face caméra, il peut faire intervenir un autre profil ou un créateur.
 
-**E. Calcul du coût publicitaire réellement supporté par commande livrée**
-- Le formateur prend l'hypothèse de 100 commandes obtenues pour seulement 30 commandes livrées.
-- Il applique donc un facteur d'environ 100 / 30 = 3,33 au coût publicitaire par commande initiale.
-- Dans son exemple, 2 USD dépensés par commande deviennent environ 6,67 USD par commande livrée, avant les autres coûts.
-- Il ajoute ensuite des charges de confirmation/suivi, de livraison et le coût du produit pour construire un coût complet, puis ajoute une marge.
-- Il illustre un prix de vente situé autour de 350 à 450 (l'unité et plusieurs montants de la transcription sont mal reconnus ou incohérents). Ces chiffres ne doivent pas être repris comme un modèle financier fiable sans recalcul à partir de données réelles.
+**E. Passage par TikTok Symphony**
+- Les créations préparatoires montrées ne sont pas nécessairement les versions finales destinées à être diffusées : le formateur indique qu'elles doivent ensuite passer par Symphony.
+- Cette partie annonce la suite de la formation sur la production de contenus publicitaires assistée par l'outil. Elle ne décrit pas dans cet extrait une procédure complète permettant de reproduire chaque étape.
 
-**F. Influenceurs et représentants de marque**
-- Le formateur recommande de sélectionner un profil dont le contenu et l'audience correspondent au produit et à l'image de marque.
-- Il valorise la capacité du créateur à produire plusieurs vidéos et à collaborer éventuellement avec d'autres créateurs.
-- Il évoque l'intérêt d'une audience déjà constituée et d'une collaboration utilisable en publicité ou en publication organique.
-- Il souligne qu'un mauvais choix d'influenceur peut nuire à l'image de la marque.
+**F. Fabrication en white label**
+- Le formateur explique qu'il n'est pas nécessaire de posséder une usine : une société tierce peut fabriquer le complément et fournir un packaging sous la marque du vendeur. C'est le modèle qu'il appelle white label.
+- Il cite phonétiquement une entreprise appelée « Orali » et mentionne un formulaire de contact. L'orthographe, l'identité de la société, son statut, ses capacités, ses certifications, ses conditions commerciales et son existence actuelle ne sont pas vérifiés par la transcription.
+- Il présente ce modèle comme une façon de lancer une marque sans investir soi-même dans une unité de production. Cela ne dispense pas le responsable de la mise sur le marché de vérifier la conformité du produit et de la chaîne d'approvisionnement.
+
+**G. Influenceurs et représentation de marque**
+- Le formateur présente une collaboration avec un créateur/influenceur comme un moyen d'obtenir plusieurs vidéos et plusieurs angles créatifs sur une période convenue, plutôt que de payer uniquement une publication isolée.
+- Ses critères de sélection sont : cohérence entre le domaine du créateur et le produit, adéquation de son contenu avec l'image de marque, audience pertinente, capacité à produire plusieurs vidéos et aptitude à représenter correctement le produit.
+- Il avertit qu'un influenceur mal choisi peut nuire à l'image de la marque.
+- Il évoque aussi la possibilité que les créateurs se connaissent et facilitent d'autres collaborations. C'est une possibilité commerciale, pas un résultat garanti.
+- La négociation du nombre de vidéos, des droits d'utilisation publicitaire, de la durée, des supports, de l'exclusivité, de la rémunération et des conditions de validation doit être contractualisée.
 
 ### 2. Analyse commerciale et opérationnelle
 
-La logique générale est cohérente sur le plan du marketing de performance : segmenter les besoins, développer plusieurs angles créatifs, tester des formats et calculer le coût à partir des commandes effectivement livrées plutôt que des seuls formulaires ou commandes initiales.
+La logique générale enseignée est une chaîne de tests : segment client → problème/besoin → angle marketing → script → format créatif → campagne → commande → livraison → marge réelle. L'intérêt est de localiser le point faible au lieu de changer simultanément le produit, l'audience et la publicité.
 
-Le point financier central est le taux de livraison. Avec 30 livraisons pour 100 commandes, le coût d'acquisition par commande livrée est multiplié par environ 3,33. Le calcul doit toutefois être réalisé avec le taux réel du produit, du transporteur, de la zone et de la période. Le taux de livraison de 30 % n'est qu'une hypothèse de l'exemple.
+Le calcul du coût par commande livrée est le point économique le plus important de cette partie. Avec 30 livraisons pour 100 commandes, le coût publicitaire est multiplié par 3,33 lorsqu'on le rapporte aux livraisons. La formule générale est :
+
+**Coût publicitaire par commande livrée = dépenses publicitaires ÷ nombre de commandes livrées.**
+
+Pour mesurer la rentabilité nette, il faut ensuite intégrer le coût des produits vendus, emballages, préparation, transport, confirmation, frais de paiement, retours/refus, taxes, commissions, service client et rémunération des créateurs. Il faut éviter de compter deux fois une charge ou d'utiliser le coût par lead comme s'il s'agissait du coût par vente encaissée.
+
+Les tests doivent isoler autant que possible les variables : objectif de campagne, configuration, angle, créatif et audience. Un budget de test doit être défini à partir du coût d'acquisition maximal acceptable, du taux de livraison attendu et de la capacité financière à absorber les commandes non livrées. Les 32 USD cités ne sont qu'un exemple du formateur.
 
 ### 3. Compatibilité France
 
-- **Applicable sous conditions :** segmentation marketing, tests créatifs, UGC, comparaison des objectifs publicitaires, suivi du coût par commande livrée et calcul de marge complète.
-- **À vérifier avant toute exploitation :** laboratoire white label, fabrication, importation, étiquetage, composition, traçabilité, allégations et statut réglementaire du complément.
-- **Non transposable tel quel :** les budgets, taux de livraison, prix, coûts logistiques et montants exprimés en DA dans l'exemple algérien.
-- **Point réglementaire majeur :** en France/UE, les compléments alimentaires sont soumis à des règles spécifiques. Les publicités ne peuvent pas leur attribuer librement des propriétés de prévention, de traitement ou de guérison d'une maladie. Les allégations nutritionnelles et de santé doivent être autorisées et utilisées dans leurs conditions réglementaires. Les affirmations sur le stress, le sommeil, la fatigue ou la ménopause doivent donc être contrôlées avant diffusion.
+- **Applicable en principe :** segmentation, tests créatifs, comparaison des campagnes Lead Generation et Conversion, UGC, analyse du coût par commande livrée, sélection contractuelle de créateurs et recours à un fabricant sous marque propre.
+- **À vérifier avant commercialisation :** statut du fabricant, composition exacte, sécurité, traçabilité, spécifications, contrôles qualité, étiquetage, notification/démarches applicables, importation éventuelle et responsabilité de l'opérateur qui met le produit sur le marché.
+- **Allégations publicitaires :** en France et dans l'Union européenne, les compléments alimentaires ne peuvent pas être présentés comme prévenant, traitant ou guérissant une maladie. Les allégations nutritionnelles et de santé sont encadrées ; seules les allégations autorisées et employées dans leurs conditions peuvent être utilisées. Les thèmes stress, sommeil, fatigue, ménopause ou récupération ne permettent donc pas d'inventer une promesse médicale.
+- **Influence commerciale :** les collaborations rémunérées ou avec contrepartie doivent être transparentes et respecter les règles françaises applicables à la publicité et à l'influence commerciale. Les droits d'exploitation des vidéos doivent être prévus.
+- **Non transposable tel quel :** les budgets TikTok, taux de livraison, coûts logistiques et montants exprimés en dinars de l'exemple algérien. Ils doivent être recalculés pour le marché, le transporteur, le modèle de paiement et la réglementation française.
+- **Conclusion France :** le modèle marketing peut être étudié, mais aucune commercialisation d'un complément ne doit être engagée sur la seule base de cette présentation. La conformité du produit, du fabricant, des étiquettes et des allégations doit être établie en amont.
 
 ### 4. Risques, limites et points à contrôler
 
-1. **Risque réglementaire élevé :** ne pas reprendre des promesses thérapeutiques ou des formulations agressives sans validation juridique/réglementaire.
-2. **Risque fournisseur :** le nom « Orali » et le contact mentionné ne constituent pas une preuve d'agrément, de conformité ou de fiabilité.
-3. **Risque économique :** le facteur 3,33 dépend d'un taux de livraison de 30 % ; il faut utiliser les statistiques réelles et intégrer les retours, annulations, frais de paiement, taxes et coûts de service.
-4. **Risque de données :** le budget de 32 USD, les taux et les exemples de prix sont des affirmations du formateur, non des résultats vérifiés indépendamment.
-5. **Risque publicitaire :** les performances d'un angle ou d'un créatif ne peuvent être conclues sans volume de dépenses, période et nombre de conversions suffisants.
-6. **Risque d'image :** un influenceur mal aligné avec la marque peut dégrader la confiance et la perception du produit.
+1. **Risque réglementaire élevé :** les accroches « problème-solution-action » peuvent devenir illicites si elles attribuent au complément un effet thérapeutique non autorisé.
+2. **Risque fournisseur :** « Orali » est une transcription phonétique non vérifiée. Aucun agrément, certificat, audit, devis ou capacité de production n'est prouvé par cet extrait.
+3. **Risque financier :** un taux de livraison de 30 % peut rendre un coût publicitaire apparemment faible très élevé par commande livrée. Il faut mesurer les cohortes réelles et intégrer les refus/retours.
+4. **Risque de calcul :** plusieurs nombres et unités de la séquence de pricing sont mal reconnus. Les montants 250, 350, 450 et les autres valeurs évoquées ne doivent pas être considérés comme un calcul validé.
+5. **Risque de test :** comparer Smart+ et manuel ou Lead et Conversion exige des conditions comparables, une attribution cohérente et un volume suffisant. Un résultat ponctuel ne prouve pas une supériorité générale.
+6. **Risque créatif et réputationnel :** un témoignage, un UGC ou une mise en scène ne doit pas laisser croire à un résultat garanti ou à une expérience médicale vérifiée.
+7. **Risque contractuel avec les influenceurs :** sans droits d'utilisation clairs, le vendeur peut ne pas pouvoir réutiliser les vidéos dans ses publicités ; sans contrôle de conformité, le contenu publié peut engager sa responsabilité.
 
 ### 5. Conclusion opérationnelle
 
-À retenir : construire une matrice problème/segment/angle/créatif ; produire plusieurs formats ; tester méthodiquement les objectifs et les créations ; mesurer le coût par commande livrée ; sélectionner les créateurs sur la cohérence de leur audience et de leur contenu. Pour la France, la validation réglementaire du produit, du fabricant, de l'étiquetage et de chaque allégation doit précéder toute commercialisation ou publicité.
+À retenir de cette partie : bâtir une matrice segment/besoin/angle, produire plusieurs concepts réellement distincts, tester les objectifs publicitaires sans confondre leads et ventes, calculer le coût à partir des commandes livrées, et sélectionner les créateurs sur la cohérence de leur audience et de leur contenu. Le white label peut réduire le besoin d'investissement industriel, mais ne supprime ni les obligations réglementaires ni le risque fournisseur.
 
-### 6. Transcription brute intégrale récupérée
+**Décision pour une exploitation en France :** conserver la méthode de test marketing et le calcul économique comme pistes de travail ; mettre en attente toute offre de complément tant que le fabricant, le produit, les allégations, l'étiquetage et les responsabilités de mise sur le marché ne sont pas vérifiés.
 
-La transcription ci-dessous conserve le texte ASR tel qu'il apparaît dans le fichier Tactiq. Les horodatages et les formulations originales sont conservés ; aucune normalisation ou traduction n'a été substituée au brut.
+### 6. Transcription brute — copie de l'envoi utilisateur
+
+Le bloc ci-dessous reprend le texte transmis dans la conversation. Les horodatages, la darija, les passages français/anglais, les répétitions et les éventuelles erreurs de reconnaissance sont conservés. Aucune traduction ni correction n'est introduite dans la transcription brute.
 
 ```text
-05:42:37.878 راك وبين وتخدم بار سريتونس داكور نخليكم
-05:42:42.160 كونتاكت الكوميرسيال نخليه لكم تحت
-05:42:44.638 لافيديو هذه كونطاكتيوهم
-05:42:47.798 فوالا وهما يتهلا يتهلا فيكم قولوا لهم
-05:42:50.120 برك جينا من جهه
-05:42:52.120 رامي ولا من جهه دي سيسي
-05:42:54.920 وهما راح يتهلاو فيكم وراح يديركم دي بري
-05:42:58.200 سبيسيالك
-05:43:00.120 هذور لابروكسون يعني انت
-05:43:03.638 برودوي جيبي وين تخدموا لاكسون داكور درك
-05:43:10.558 كيفاش تسوق
-05:43:13.360 نعاود ندير خفيف راح تدخل جي بيتي تفتش لي
-05:43:16.760 بروبليم اللي كان فيزاير ليزونغل ماركتينغ
-05:43:19.638 لقينا ديجا ديزون ماركيتين شابين هاو هما
-05:43:23.878 وم بعد تحكم اونغل ماركيتين تشوف لالونت
-05:43:26.958 اللي تمشي يقوللك ديجا لهناشوااندا
-05:43:29.920 قالكمش توجور على سوليسيون سيرتو فيستريس
-05:43:34.478 عندك لاشغاندازيوم
-05:43:37.040 اوكي ابريمو راها تقدر انت هذا لالون كي
-05:43:40.638 تبيع فيونغل ماركتين وتشوف بلي الكوست
-05:43:42.638 طلعلك تبدلون ماركتين دوزيام تقدر انت
-05:43:47.478 تجي تخدم اونتي ستريس ينجحلك اونجل ماركت
-05:43:50.520 اخر
-05:43:52.760 نورمال
-05:43:55.320 نخدموه
-05:43:58.878 يخدم وتخرج
-05:44:02.798 كيفاش
-05:44:08.440 واعرين
-05:44:13.638 مليحه
-05:44:15.718 بزاف وعلاش
-05:44:17.878 يعرفوا يجوز كومبليون
-05:44:20.360 الحاجه الاولى ليكيبون
-05:44:23.200 لازم تفيس
-05:44:25.320 لازم تخدموا سي
-05:44:28.200 ولا كرياتيف
-05:44:31.280 معك
-05:44:34.320 ‏de contenu
-05:44:57.958 ما تبينوهشور
-05:44:59.798 ما تبينوهشبرودوي
-05:45:03.240 في فيديو ديالكم شغل ما تبينوش بزاف يقدر
-05:45:06.680 يهضر عليه وهو هاز في يدو ولا يقدر يهضر
-05:45:08.958 عليه ديريكتومون الحاجه الثانيه ليكيب
-05:45:11.240 ايفيتيو الكابشن داكور نورمالمون كان
-05:45:13.520 فيديو تاع لي كرياتيف دي كومبليمونمونير
-05:45:15.958 فهمكم كيفاشديفاش تجوزوهم مليحكيب
-05:45:22.840 في اللاندين بيج تاعكم ما تكونوش اكريسيف
-05:45:25.680 يعني في السيت ويب تاعكم ما تقولوش ش
-05:45:28.240 توجور يساعد على ماشي يقضي على اوكي
-05:45:32.680 قلنا تحكم نورمالمون كان فيديويف كان كلش
-05:45:36.400 على هذا تحكم كومبليون كومبليمونمونير
-05:45:40.080 تاعكمل اشوااندا ولا سيلينيوم ولا
-05:45:44.160 سيلينيوم سيلينيوم سوي مليح
-05:45:48.240 سلينوم
-05:45:55.160 سيليوم
-05:45:57.680 جاني فيراسي برك
-05:46:00.798 سوميسون
-05:46:03.798 سيستير
-05:46:07.000 فيزاف
-05:46:15.040 شباب تحكم
-05:46:21.160 واذا عندك روحك
-05:46:30.920 لي
-05:46:32.638 كوندي كون تخدم دم
-05:46:37.280 راح تخدم
-05:46:39.638 بال بالكلوكن باش ما يبلوكيوكش كور ولا
-05:46:41.798 تخدم
-05:46:43.320 بيج تاعك تكون سوفت يعني ما تكونش اكريسيف
-05:46:45.638 كي تكون في الليد دونك انت ش راح دير قلنا
-05:46:48.280 عندنا بليز اون ماركتين اوكي في كل اونكل
-05:46:51.240 ماركتين عندك الليد وعندك الكونفرجن اوكي
-05:46:55.680 دير كريه دير س كريه سمارت بلوس وست كريه
-05:47:00.958 مانويل وهنايا دير 6 كر سمارت بلوس وست
-05:47:04.040 كريه
-05:47:05.120 انا نروكوموندي في الكومبا ندير ان بيجي
-05:47:07.440 بين 30 حتى 40 دولار انا ندير 32
-05:47:11.760 ما عندهاش معنى مي انا نحب ندير 32 دولار
-05:47:14.520 كل واحد قصيد ماديروش بيجي طالع بزاف سيو
-05:47:17.638 في الديبار ماديباسيوش دولار في التيست
-05:47:20.840 مليحه بجي بين هذا اوكي ابري شوفوا البجي
-05:47:25.440 على حساب البجي ديالكم انت باش تستي
-05:47:27.680 بزافسك
-05:47:29.240 هكذا كيدير اون ماركتين واحد فيه ليت
-05:47:31.798 كونفرجن 32 3 32 32 ديجا لهنا برك راك صار
-05:47:37.080 في واحد دولار غير في التيست اوكي دونك
-05:47:39.760 تقدر تنقص تقدر بليزور انا حكيلكم باش دير
-05:47:42.798 تيست صحيح وتيستو
-05:47:45.718 مليح اوكي هنا قناتيستيو باش نعرفوا شكون
-05:47:49.440 حمشي في البرودوي اسكو الليد ولا كونفرجن
-05:47:52.440 انا بيرسونشلي بزاف الليد كاين دي برومشي
-05:47:55.958 فيهم كونفرجن دونك ديجا لازم اسكو الليد
-05:47:58.638 ولافرجن ومن بعدها راح تيستي اسكو سمارت
-05:48:01.558 بلوس ولا المانوي دايور بلاك ملي تجي
-05:48:04.718 تشوفوا لافيديو هذ راح تكون خرجت اوبسيون
-05:48:07.400 اسمها سمارت بلوس 2.0 فوالا دبلي تيك توك
-05:48:11.638 درت معهم ديجا ريون وهضرنا على هذا لو
-05:48:15.280 برودوي حيخرج هذا راح يجمع بين هذ الزوج
-05:48:18.240 كابابل من تجي تشوفوا الفيديو ماراحش
-05:48:20.280 تلقاو كامل مان راح تلقاو غير سمارت بلوس
-05:48:23.440 لكن هي سمارت بلوس 2.0 اوكي دونك انت ما
-05:48:27.520 قلنا اون ماركتين عندك الليد وعندك
-05:48:30.040 الكونفرجن ابي تستي
-05:48:33.280 سي كرياتيف انت مايهمكش مان ولا سمارت
-05:48:35.520 بلوس انا نسمرت بلوس يعني نصحمارت بلوس
-05:48:39.600 اذا كونت تاعك منسر سيرفيس نصحمارت بلوس
-05:48:43.520 ودير فيهم 6 كرياتيف
-05:48:47.920 كرياتيف
-05:48:50.798 نوريكمش تخدموا بالكلوكين باش كفرج
-05:48:53.798 ونعطيكمش تخدموا فورم تاعكم باش مازك
-05:48:58.680 توكوزيف
-05:49:00.600 وتبلوك الفورم
-05:49:03.680 اوكي
-05:49:10.440 تخرج بزاف وتقلي كامل تقدر كل ماركتين
-05:49:15.920 ديرون وحده ماشي لازم مي تقدر
-05:49:21.400 والطبقه التسكيليه تماع
-05:49:25.558 وهذه افضل طريقهين هي
-05:49:29.638 لانه
-05:49:31.478 كل ماركت راح يحكي مع اوكي هذا يحكي على
-05:49:37.200 هذا يحكي على هذا يحكي على
-05:49:49.080 حاجه
-05:49:50.840 هذك الفكره كومبليمونيمونير دك نوريكم
-05:49:54.120 كيفاش تخدمواسم
-05:49:55.878 براتيكم كيفاش تلونصيو تاعها سيت نيش نصح
-05:49:59.440 بها بزاف كفرت حجريكيب كونوا خدموا ريكلو
-05:50:03.360 لانه ما راهيش مربحه جدا راهيش ريسك تخدم
-05:50:07.680 في كومبليمونير دونك اخدم مع دي
-05:50:12.200 لابوراتوار نقولوا دي سوسيتي دكسون يكونوا
-05:50:15.760 اري من ليطا ويكون باين وشوفوازين تاعهمش
-05:50:20.200 مداير ما تخموش
-05:50:22.200 كبوري
-05:50:26.200 نسينا
-05:50:31.080 راح نعطيكم حاجه شوف
-05:50:34.120 احسبوا توجور توجور انتما
-05:50:37.798 حط رواحكم في
-05:50:42.798 الحاجه الاولى تحسب قداش
-05:50:45.760 اوكي احسبون
-05:50:48.000 احسب تحسب احسب 30 الليد ش معنتها معنتها
-05:50:52.520 كي تجيب 100 كوموند راح تليفري 30 حسب
-05:50:55.400 المينيموم بوسيبل بدا اذا ليفريت اكثر
-05:50:57.958 حاجه مليحه اذا ريفريت قل راك مدير حسابها
-05:51:00.840 ديجا اوكي سي نقولوا حنايا باغ اكزومبل
-05:51:03.080 الكوست تاعنا راه دولار اللي هو كوست هذا
-05:51:06.680 هو كوست جينالمون اللي دور فيزاير تيك توك
-05:51:11.440 بلاك يكون قل نحكموا احنا كوست دولار اوكي
-05:51:14.760 راح تو سمبلون
-05:51:17.558 فوا اوكي دير فوا
-05:51:20.360 فوا ثلاثه وعلاش فوا 3 ليكيب لانه انايا
-05:51:23.878 من 100 الليفري 30 اوكي تما كي ندير انايا
-05:51:29.000 100 ق 30 نلقى 33 اوكي هنا نحسبوا بلاوا 3
-05:51:33.520 لانه باكزومبل اذا انايا صرفت
-05:51:37.958 200 دولار 200 دولار
-05:51:41.920 فوالا وجبت كي صفت 200 دولار جبت 100
-05:51:45.440 اوردر
-05:51:47.478 فوالا ومن 100 اوردر
-05:51:50.040 ليفريت 30 اوردر
-05:51:52.638 يعني كي تحكم 200 قسمه 200 قسمه 30 راح
-05:51:58.400 تلقى بالتقريب 6 صفر فاص 6 فاص اوكي هنا
-05:52:04.680 باش نكون نقول ندير 33
-05:52:07.400 بال راح تلقى
-05:52:10.040 نحسبوها بالككيكاتريس
-05:52:13.440 فوالا
-05:52:15.240 200 قسمه 30 راح تلقى 6.60 60 200 نقسم
-05:52:19.040 3.3
-05:52:20.360 فوالا راح تقرب تقريب 6 راح تلقى بالتقريب
-05:52:24.840 6 دولار كي تقسم على 33%
-05:52:28.680 اوكي يعني هنايا الكوست ريال الكوست
-05:52:33.798 تاع الليفري ماراهوش اثنين راهو سته اوكي
-05:52:38.000 يعني انت كي تبغي تحسبه من الاول راح دير
-05:52:40.600 2 فوا 3 لاني انايا حسبت المعامل المعامل
-05:52:45.160 هو تو سامبلون عدد ليليت لي كوموند
-05:52:49.600 قسمه ديليفري اوكي هذه استيماسيون يعني
-05:52:52.600 بالتقريب في الجزائر يعني انا حنحسب باللي
-05:52:55.600 عندي شارج تاع 6 دولار بالتقريب بالتقريب
-05:52:59.160 ما على باليش ح تشوفوا الفيديو بالتقريب
-05:53:01.878 الدولار 1 دولار هو 250 دينار جزائري يعني
-05:53:06.920 6 دولار راهي بالتقريب 150 الف اوكي فوالا
-05:53:14.040 راهي 15000
-05:53:18.520 يعني ليكيب انتوما حق البيبلي سيتي راح
-05:53:21.240 ياكل واحد 150 اوكي نزيدوا نزيدوا لها
-05:53:26.000 نقولوا 20000 حق الكونفيرماسيون وسويفي ون
-05:53:30.280 كل شي ونزيدوا لها
-05:53:33.280 لاليفريزون اكزومبل تنقص تنقص الكليون
-05:53:37.200 20000 علىفريزون
-05:53:40.400 باش ما تجيش غاليه ونزيدوا البرودوي
-05:53:43.040 كومبليمون بري تاعهم جينالمون يدوروا بين
-05:53:46.478 45000 بلاك 90 ولادي لا كونتيزواان
-05:53:52.320 تاع 60
-05:53:54.920 يعني انا لهنا البرودوي را مسقلي ب 1500 ب
-05:53:59.600 40 بلوس 60 هنا البرودوي راه مسقاملي
-05:54:02.920 فينال 250 يعني انايا نحط فائده فوق 250
-05:54:09.080 نقدر نبيع على الاقل 350
-05:54:12.760 حتى 450 يعني باش نخدم بفائده مليحه
-05:54:17.840 اوكي دونك ليكيب كابو يجيكم قلب تليفري قل
-05:54:23.200 احنا نحسب توجور في الماكسيم بوسيبل
-05:54:26.920 اذا ليفرينا اكثر ولا الكوس اقل راح تكون
-05:54:31.000 فائده لينا دك نعاودلكم الشرح في هذه
-05:54:33.558 الناس مافهموش باش تطير البرايسين تاعك
-05:54:36.320 لازم تحسب ليشارج تاعك اوكي ليشارج تاعك ش
-05:54:39.280 عندك عندك ثمن المنتج عندك
-05:54:43.878 الحق لاليفريزونفيما
-05:54:46.680 الحق الكونفيماسيون وسويفي زدت 20 الف انا
-05:54:50.360 دير فيها الروتور ولا دير فيها كش ما نقصت
-05:54:53.240 من ليفريزون يعني شار زايده اوكي والادس
-05:54:56.680 اللي كلالي واحد 150 يعني كلش جاني 250
-05:55:02.120 اوكي جاني 250 كي جاني 250 انا سامبل راح
-05:55:07.240 نزيد على الاقل
-05:55:10.440 100000 الف دينار الفائده حتى 2000 دينار
-05:55:17.040 ز نقدر نقدر نزيد 2000 دينار في الاول
-05:55:19.958 ننصحكم تحط 2000 دينار في الاول ومن بعدها
-05:55:22.320 تبدا تهبط فيلي بروموسيون اذا طلعلك
-05:55:24.558 الكوست حتى 350 دينار هكذا تخدم انس واذا
-05:55:28.320 هبطت الكوست راك في الفائده اكثر واذا
-05:55:31.120 طلعطو د ليفريزون راك في الفائده اكثر لكن
-05:55:34.520 انت توجور تحسب على المينيموم بوسيبل اوكي
-05:55:37.840 تاع المينيموم المينيموم شحال لازم باه
-05:55:41.760 نخرج فيها على الاقل اوكي فوالا ليكيب هذه
-05:55:45.478 كانت لابارتي تاع كومبليمونير
-05:55:48.520 نورمالمون باذن الله ان شاء الله تكونوا
-05:55:50.638 فهمتوا
-05:55:53.638 فذاارتي خوتي راح نحكوا كيفاش ندير
-05:55:55.840 لاستراتيجي ماركيتين تاع كومبليمونير
-05:55:58.360 مفناش ندير بروكت ريسيرش والبرايسين
-05:56:01.200 نشوفوا كيفاش ندير لاستراتيجي ماركيتين
-05:56:03.718 يعني وشنو هما ليسوناليتي بيبك نخيروهم
-05:56:07.320 كيفاش نخدموا لي كرياتيف ليزون ماركيتينغ
-05:56:09.920 اكسيتيرا اكسيتيرا دونك بدون اطاله خلوكم
-05:56:12.958 مع عبد السلام يفهمكم كيف كيفاش دير
-05:56:15.320 لابارتي خوتي راح نحكوا على لو
-05:56:17.478 كومبليمونير وستراتيجي ماركيتينغ اللي
-05:56:19.878 لازم تندار باش الكومبليمون يمشي بطريقه
-05:56:22.478 شابه ماكم تشوفوا خوتي هذا الكومبليمون
-05:56:25.040 اللي خيرناه باش ندير لكمبيرونس تاع
-05:56:27.200 الكيستادي هذ تاع لافورماسيون ولونسيناه
-05:56:29.958 ومشا بطريقه سينما دونك بدون اطاله راح
-05:56:31.958 نوريكم كيفاش درناجي هذا الكومبليمون
-05:56:34.400 كومبليمونيس
-05:56:36.000 دونك فوالا المقلقينش
-05:56:38.558 سمبلون باش نخدموا يقولوا دي كرياتيف
-05:56:41.000 وستيجي ماركيتين اللي نقدروا نجيبوا بها
-05:56:43.680 دي كوموند افيك
-05:56:45.040 كو بار اش يكون هابط يعني الكوستعنا يكون
-05:56:47.798 هابط والفايده تكون طالعه لازم ندير واحد
-05:56:50.240 السيستيم خفيف اللي هما ليزون ماركيتين
-05:56:53.000 خوتي نخدموا على ليزونغل ماركيتين وعلى لي
-05:56:55.600 كرياتيف دونك ليزونغل ماركيتين سي كوا
-05:56:58.280 ليزونغل ماركيتين هما الزوايا التسويقيه
-05:57:00.120 اللي نقيسوا بها لي كليون تاعنا دونك على
-05:57:03.120 بالنا ما يقولوا هذا الكومبليمون
-05:57:05.478 اليمونتير هما يقيس العباد بزاف ديفيرون
-05:57:08.400 عباد كاين عباد ما يقولوا النساء رجال
-05:57:11.958 النساء اللي عندهم لامينوبوز اللي يدخلوا
-05:57:14.200 في هذاك السين تاع فوق 40 سنه كاين دي جون
-05:57:16.600 ما يقولوا لي سبورتيف كاين عباد
-05:57:18.638 ليزيتوديون كاين تما هذوما كاع ليزونغل
-05:57:20.878 ماركيتين انا باش نجيبهم نروح نقول اطيني
-05:57:24.280 ماركيتين كومبونس
-05:57:27.280 هو يقسمهم
-05:57:31.600 كيفاش ندير هذ الحاجه
-05:57:38.120 ماركت
-05:57:40.440 كونيست
-05:57:47.920 اش
-05:57:51.718 نقول ماركيتينطينيون
-05:57:56.320 ماركيتين وليزون دونك ليزون ماركيتين
-05:57:59.958 ستورال
-05:58:01.920 ما يقولوا هنا ماجبنيش هنا اناجي بيتي
-05:58:06.558 ماجبنيش هنا عجبني
-05:58:08.718 هنا عجبني هنا الفوق هنا الفوق ما قنعنيش
-05:58:11.478 هنا ليزوديونس عجبني قالك لي بروفيسيونيل
-05:58:14.558 ستريتي ستريس او ترافاي تسما لعيبات اللي
-05:58:17.160 يخدموا في الخدمه عندهم ديدلاين تما
-05:58:19.680 ديطاشي يديروهم ليزيتديون لي سبورتيف لي
-05:58:23.440 بارون يعني البارون انا بارون واحد وعندي
-05:58:26.680 هذا الستراس يا اخو انا بارون دي ستراس
-05:58:29.120 الايامات الولدشي يرقد دونك من داك نضرب
-05:58:32.040 حبات منه صديش نحكيلكم خوتي عندك لو
-05:58:35.240 كونسومات بيان ا كاين عباد يحبوا
-05:58:39.000 ياخذواسالون
-05:58:41.240 يو مننا دونك انا نبروفوندي فيديونسكور
-05:58:45.320 بعد قالك ميساج سون ليزوانسي
-05:58:49.280 يقلقواس
-05:58:51.520 الليحبوا ينحيو لافاتيكحبوا
-05:58:53.878 عندهمخيسم
-05:58:56.040 لي ميساج ابري هذ ماسحقوهمش خوتي تسحقوا
-05:58:59.520 انتما بوكو بليز هما لي ميساج وليزوديونس
-05:59:02.440 فوالا خوتي انا مدير هذ الحاجه يعني نجيب
-05:59:05.240 ليزونغل ماركيتين تاعي
-05:59:07.000 وليزوديونس نقسمهم
-05:59:09.200 ابي واش ندير راح نخدم دي كرياتيف نخدم دي
-05:59:12.120 كرياتيف الحاجه الاولى خوتي لازم نعرفوا
-05:59:14.680 انواع كرياتيف كاين الكرياتيف اكلي
-05:59:17.280 البروجي سي بور موا خوتي انا بور دك
-05:59:21.120 نوريكم كل مرحله نوريكم وشنو هيشنو هو
-05:59:24.080 الاكلي وشنو هو البروشنو هوجي انا بور موا
-05:59:26.200 بور موا شوف هذا الاكلي هذا هو اللي يجيب
-05:59:29.200 ريزيلطا بزاف الاكلي هو الكرياتيف اللي ما
-05:59:32.080 فيه ني مونطاج ني والو يعني ملي تبدا بلاي
-05:59:34.760 وحتى الاخر ما تحبش
-05:59:36.798 دك نشوف اكزومبل زعما
-05:59:41.400 اوكي تكون مقلق ولا كاين ياماتش
-05:59:44.200 ماراكش بصح البروبليم كو هذاك النهار اللي
-05:59:46.638 ما تكونش فيه بيان تخرجلك حاجه امبورون
-05:59:48.920 لازم نديرها الناس لازم تهضر معهم الشغل
-05:59:51.840 لازم تفرح قضيه شابه ما على باليش كاش
-05:59:53.920 خدمهش عفسه امبورون خدمه
-05:59:57.680 ضرب حبات موراها ساعه موراها ما عندك حتى
-06:00:01.280 مشكل في حياتك
-06:00:04.478 الهدوء طمانينه
-06:00:06.160 راح في الاعشاب في الاشواف
-06:00:08.760 100
-06:00:11.080 فوالا شريتيف
-06:00:13.718 هذا هو الاكلي الاكري كرياتيف
-06:00:18.320 كرياتيف يقول تما ملي تبدا بلاي
-06:00:21.760 تكوبي ما يجيش فيه مونطج يجي ديريكت
-06:00:23.920 سبوناني ماشي ك زعما فيستديو وكذا يعني
-06:00:26.680 تقدر تشوف هنا الجي سونطري تقدر تشوف
-06:00:28.680 الحومه تقدر تشوف تراب تقدر تشوف دروج
-06:00:30.958 مايهموش شغل سي با
-06:00:33.798 سبونتاني
-06:00:34.958 سبوناني هو اللي يجي بزاف وشنو باشدي لازم
-06:00:38.280 يقولوا كونديسيون الانسان اللي يكون يهضر
-06:00:42.160 يكون يهضر بلافيس هذا هو لا
-06:00:46.958 كوندي تكون تهضر بلافيونس دونك اذا جيت
-06:00:50.878 تهضر تقيل وكذا ما تصلحش بزاف تما العباد
-06:00:54.080 اللي يهضروا هكذا بلا كونفيونس سي فري
-06:00:55.360 بالك قلال شويه اللي يهضروا مع الكاميرا
-06:00:57.160 اليس بون انا واحد منهم الحمد لله ربي
-06:00:59.280 عطاني هذ الموهبه اي برودوي نقدر نبيعو في
-06:01:01.520 الدنيا مي انت اذا ما تقدرش دير هذ الحاجه
-06:01:04.160 تهضر بلا كونفيونس ورابيد نصحك تشوف اخر
-06:01:07.920 يديرها في بلاستيك دونك يقدر يكون دين ولا
-06:01:11.958 انفونس ولا تومون واحد سبون تعرفنا
-06:01:16.638 عباد هكذا دونك فوالا هذا لاديسيون الاولى
-06:01:20.240 لاديسيوني
-06:01:21.798 كيكون هذاك البنادم يحكي بلا كونفيونس
-06:01:24.120 لازمله انونغل ماركيتين بويسون انا هنا
-06:01:27.040 واش حكيت خوتي حكيت العباد اللي عندهمس
-06:01:30.958 مصحيت الوينين اون ماركتين قلت لهم قلت
-06:01:33.958 لهم سي اوكي تجوز يامات يكون مقلق كاع كاع
-06:01:37.280 نجوزوا يامات مقلقين بصح الصعيبه سيكو
-06:01:40.000 هذاك النهار اللي يكون مقلق يكون عندك
-06:01:41.840 حاجه تفريهم شغل تفريه قضيه من هنا من هنا
-06:01:44.478 فهمني تما هذاك النهار كيكون انت مقلق
-06:01:48.200 ومدبريس وهذاك النهار تخرجلك حاجه
-06:01:49.840 امبورطون هنا يجي رول الكومبليمونير
-06:01:53.600 وتاخذ حباتلاكسيك وكلش فوالا اخوتي هذا
-06:01:57.718 برومي تمايب كريف وينر الاول نمبر ماكش
-06:02:03.000 خير منه يجيب ريزيلطا دوك في الكيستادي
-06:02:05.120 تشوفوا ليكيباني
-06:02:07.240 كاين البرو البرو صافا البرو بوكو بليس
-06:02:10.160 بور ليماجانيك ولكن يجيب ريزيلطاك
-06:02:13.478 ماشي ماي خوتي البروس
-06:02:19.558 مليح وحاجه المشكل عندك
-06:02:26.080 هنا
-06:02:28.360 100
-06:02:30.160 غلاك bienك تقدر دير ليطاج تاعك ما يلزم
-06:02:34.040 الحال
-06:02:36.600 فوالا قال اكشن عمر يوجي سيتي يوجي سي هذ
-06:02:42.520 يشريت
-06:02:44.878 كوننت هذ معنتها واحد يدلك الكرياتيف تاعك
-06:02:49.840 تاعك يقدر يبان يقدر ما يبانش ناخذ ان
-06:02:52.360 اكزومبل زعما اكزومبل هكذا
-06:02:57.600 الناس عندهم بروبليم دس على بها كاين هو
-06:03:00.920 كومبليمونير 100
-06:03:05.000 valر
-06:03:07.440 باش نبعتون ديالك
-06:03:10.360 خوتي كرياتيفو خدمناهم في ساعه شوف درناهم
-06:03:15.240 في ساعه ماحيرش ساهلين بزاف يافدي
-06:03:22.160 ماطول
-06:03:25.120 عليه
-06:03:27.400 كان يبان هذا هو البرو هذا هو البرو
-06:03:31.520 سي
-06:03:32.320 >> باش دير هذا البرو لازملك ستديو يعنيدي
-06:03:36.200 ان ستديو دناج تو سامبلون ولا تما تكون
-06:03:39.920 حاجه هكذا شويه برو اوكي ابري با اكزومبل
-06:03:44.440 بالي تلفلكم تقولو لي وين ولا ما كاين با
-06:03:47.478 اكزومبل ليسباس ستديو تحوسوا عليه في
-06:03:49.200 انستغرام ولا كاين جاي في الجيزونطل تروح
-06:03:51.520 يكريلك ليسباس هذا بك 600000 ولا وتعضر
-06:03:56.760 ويعطيلك ليزاكسيون تاعك
-06:03:58.798 هذا البرو البرو ملح ب ليماجوا
-06:04:02.240 سير كونفيون الكليون يقول تما هذا برو م
-06:04:07.558 قلتلكم توج خوتي الستيل الاول سبونطاني هو
-06:04:10.160 اللي يبيع بزاف باش تفهموا هذا لازم يكون
-06:04:13.000 بور ليماج ولكن لازم كاع يكون باش دير هذا
-06:04:16.600 الفورما برو شش لازملك لازملك ما يقولوا
-06:04:18.920 ان بيرسوناج يهضر با فورسيمون يكون يهضر
-06:04:21.200 بلا كونفيونس بزاف ما الاول ما تاع
-06:04:22.958 سبونتاني يكون يهضر نورمال يكون عندك ان
-06:04:26.040 سكريبت سكريبت هذاك التكست تكتب يجي فيه
-06:04:28.718 بروبليم سوليسيون
-06:04:31.200 اكشن ما البروبليم هنا ش قال
-06:04:36.080 مليح وحاجه المشكل عندك
-06:04:49.680 وهماسين هذا هو
-06:04:58.520 وهكال
-06:05:00.638 يلزم الحال
-06:05:02.760 فوالا هذول
-06:05:07.240 اكشن
-06:05:10.240 اذا هض بالفرنسوني انا قلت له بالعاني شغض
-06:05:14.718 فلاك وكلش ما يقولوا باش يكتب واحد سيرتان
-06:05:17.520 باسكو كاين عباد اللهغالب شغل كيشوفوا
-06:05:19.760 انسان يهضر بالفرونسي يديرو فيه كونفيونس
-06:05:22.558 تما شغلكروكيت انا
-06:05:24.440 ماشي نقصك خوتي مي فهمتوني كيفاش في
-06:05:27.200 التسويق في الماركيتين
-06:05:31.000 هو قال هو قال عمر فورمي باش تجيك لا
-06:05:33.320 كوموند انا قلتله تجيبها شويه بفرونسي باش
-06:05:35.280 تقيس هذك الكاتيغوري تاع العباد اللي
-06:05:38.160 يحبوا عباد يهضروا بفرونسي دونك هذا
-06:05:40.280 الكاتيغوري دوزيام اللي هو ما يقولوا
-06:05:42.558 البرو كاين اليو جي سي يو جي سي هو حاجه
-06:05:45.040 سبونتاني حاجه تقدر تجي هذه تقدر تعيط لها
-06:05:48.478 اوجي سي برك هذا ملامرك هو الكريتور
-06:05:52.798 ما يوجي
-06:05:56.320 عندهم
-06:05:59.160 هو 100
-06:06:04.400 خوتي تشوفوا هذا كريف هذا باشدي لازم
-06:06:09.478 تفيان هذ الاولى
-06:06:18.280 وديها
-06:06:22.200 حاجه خفيفه
-06:06:25.200 عندهم على
-06:06:29.400 100
-06:06:45.440 ديجن
-06:06:50.718 فيج
-06:06:52.840 تبدا فيزاج لازم لياسيون يعني كل
-06:06:57.440 لياسيونها اذا
-06:06:59.878 نركيو زعما الكرياتيف هذه اللي درتها هذيا
-06:07:04.840 ليكيب سي تكون مقلق ولا كاين مج
-06:07:07.360 >> هذه الاولى
-06:07:09.400 وهذه الدوزيام
-06:07:12.600 تشوفوا هذه الجي سونك الجي سونطر فيها
-06:07:14.680 سراس وحنا رانا عايشين في بلاصه تاع
-06:07:16.280 السراس سي او كي تكون سريسي ولايكون ياما
-06:07:18.520 دوزه مقلق العبسه العيانه كيكون عندك هذاك
-06:07:20.958 النهار عبس ونديرها خوتي لامبورطون تاع لي
-06:07:23.760 فارغياسيون حاجه بزاف بزاف امبورون راك
-06:07:25.760 تشوفوا بين الزوج وهد الزوج الفرق تاع
-06:07:28.000 الكوست الشاسع هذه جابت كوس بزاف شباب على
-06:07:31.200 هذيا تسما لو كان مادرتش انا الفارياسيون
-06:07:33.638 دوزيام لو كان ما نطيحش في كوست شباب تسما
-06:07:35.878 لازم كل حاجه ديرها فارياسيون تسما
-06:07:37.840 اكزومبل ما هذه وهذهيف
-06:07:41.360 كيف كيف برك هنا ليياسيون مش مبدل مبدل
-06:07:44.160 ليماجز هنا
-06:07:53.478 كيفاش ليماج هنا فوق المطرح وهنا فوق
-06:07:55.400 الحطب
-06:07:58.680 هذيا الاولى دوزيام سكريبت الهضره اللي
-06:08:01.878 كان يهضر هنا كان يهضر هنا ماشي كيف كيف
-06:08:04.280 هذ فارياسيون اخرى تسم تلعبوا على لياسيون
-06:08:07.200 بدلوا ليزونغل فيزال وكلش هذو هما خوتي تو
-06:08:10.360 سامبلون ليزون ماركيتين لي كرياتيف سي برو
-06:08:15.760 يقولوا هنا
-06:08:22.878 عرفتين
-06:08:25.760 بيناتنا هي لازم تحط روحك بلاصلي باش
-06:08:27.878 تحصحكين
-06:08:29.760 روحك في بلاص هذاك السيد اللي يعاني بهذا
-06:08:31.360 البروبليمك زعما انا مستريسي نجوز ديس انا
-06:08:36.638 بور البروبليم كيكون مستريسي النهار عندي
-06:08:38.878 خدمه ولا راح نقصر ولا ننتسابي باكزومبل
-06:08:42.240 فهمتوني ليكيب شغل لونغل ماركيتين الوينر
-06:08:45.520 تاع هذا الكومبليمونير اذا ناخذوا ان
-06:08:47.520 كومبليمونير اخر باكزومبل واحد يعاون
-06:08:50.718 بالشيان نقدر نلقى اونجل ماركيتين وهذا
-06:08:53.320 اخر نقولوا تسما اكزومبل انا نسي نفهم
-06:08:56.120 هذوما لعيبات السمان وشنو هو البروبليم
-06:08:58.040 تاعهم الكبير اسكو البروبليم تاعهم الكبير
-06:09:00.200 هي الناس كيشوفوهم اسكو البروبليم تاعهم
-06:09:03.160 الكبير سي كيلبسوا تريكوات ما يجيوهمش تما
-06:09:05.400 نسي نحط روحي في بلاصه هذاك السيد ونتيت
-06:09:07.558 ونشوف اللي يمشي بري فوالا مر ما تكملوا
-06:09:11.200 قلنا باللي الاكل لازمين اون البرو فيه
-06:09:15.280 سكريبت والمونطج ما اللي شفنا تاع يونس
-06:09:17.638 اللي كان يهضر دوك فيستوديو سكريبت مونطاج
-06:09:21.240 وهذ يو جي سي كرياتور بليس وين اون كيف كي
-06:09:24.878 تكملوا هذا فايز كاع واش ندير نروحوا
-06:09:27.360 نلونسيو الاد تاعنا ستراتيجي تاعنا دك
-06:09:30.320 نشوفوهم عندنا نتيستيو بالليد ونتيستيو
-06:09:33.160 بالكونفيرجن هنا في لابارتي تاع التستينغ
-06:09:35.958 راح نشوفوا كيف كيفاش ندير التستين تاعنا
-06:09:38.718 وشنو هما لاستراتيجي ناخد ابري خوتي في
-06:09:42.080 تيك توك ادخل قلت لك تقول لي دو يجي بزاف
-06:09:44.958 وثاني كاين واحد النقطه لازم اجوتيها راك
-06:09:47.160 تشوفوا هذا الكرياتيف هذوما اللي درناهم
-06:09:50.080 كاع ماشي هذوما لي كرياتيف اللي نلونسيو
-06:09:52.958 بهم هذوما لي كرياتيف اللي نخدموهم لازم
-06:09:55.558 نجوزوهم على السمفوني سمفوني هيوتي ما
-06:09:59.958 يقولواسيفك
-06:10:05.600 راح تزيد تفهموني خير وخير هذوتي ربي
-06:10:08.958 يحفظكم نتلاقاي
-06:10:11.360 مورا
-06:10:13.798 فلابتي خوتي راح نحكوا كيفاش ندير لا
-06:10:16.360 بروديكسيون تاع كومبليمونير بيان سير ما
-06:10:19.200 تسحقش انه انت تكون عندك ايجزين ولا
-06:10:21.080 تنفيستي ملاير باش تحلزين نو تخدم غير في
-06:10:24.080 الواي لابل يعني كاين وايت لابل يعني شركه
-06:10:27.240 هي اللي ديرلك هذ الحاجه تخدملكومبليمون
-06:10:29.478 اللي راك حبه وديلك الباكاجين تاع يعني
-06:10:32.280 اللي راك حبه وسي بون يعنيك تشري عليهم
-06:10:34.798 جمله وهما يدير لابروديكسيون هذعيطولها
-06:10:37.440 الوايت لابل يعني لي مارك تاع العالم كاع
-06:10:39.520 ولاو يتلونساو بالوايت لابل الوايت لابل
-06:10:41.760 اللي لوننا به الكومبليمونير تاعنا نديرو
-06:10:44.120 فيها كونفيونس هي الوايت لابلسمها اورالي
-06:10:47.040 اورالي هذيا باش تنسكريفي فيها يعني نخليك
-06:10:50.200 الرابط فيديسكريبسيون تدخل عمر برك
-06:10:52.718 الفورمر الرابط دير لادوموند و بعد
-06:10:55.600 يكونطكتيوك باش يخدمولك الكونتيتي اللي
-06:10:57.878 حبيتها والكومبليمون اللي حبيته
-06:11:01.558 ف لابارتي خوتي راح نشوفوا كيف كيفاش
-06:11:03.718 نخدموا لي كرياتيف تاع لي كومبليمون
-06:11:05.878 اليمونتير بالسفوني دونك بدون اطاله خليكم
-06:11:08.878 مع سكرين ريكورد ليكيب بعد ما كملت
-06:11:11.080 لابارتي الاولى تاعبروديكسيون تاع لي
-06:11:12.600 كومبليمونير راح ندوزو لابارتي هذ وراح
-06:11:15.040 نديو مليح كيفاش تخدموا دي كرياتيف يكون
-06:11:17.718 عندكم مارك في كومبليمونير ولا راح
-06:11:20.520 تلونسيو مارك في كومبليمون فابيت ليكيب
-06:11:24.638 راح نبازي على واحد فيديو اللي هو لي
-06:11:27.320 فيديوون
-06:11:28.840 تاعك الحاجه الاولى ليكيب ش هواركش
-06:11:33.280 نقصد به سمبلون مارك هو انفون اللي راح
-06:11:37.558 يبزون لاك تاعك في سوسيو
-06:11:40.478 ماشي بلاسمون واحد ولا زوج فيلي ستوري ولا
-06:11:43.840 فيديو واحد ولا زوج ولا فيديو جي سي نو
-06:11:46.440 راح يكون ريبريزون على مارك اللي را
-06:11:48.400 يفتملك بليزور فيديو في مده طويله بيان
-06:11:51.120 سبيان س على حسب المفاهمه تاعكم وميم راح
-06:11:53.520 نجيو لابارتي تاع لانيكوسياسيون كيفاش
-06:11:56.320 تكون
-06:11:58.080 وكامل لي ديطاي هذو فوالا دونك ليكيب باش
-06:12:00.520 تفهموا اكزاكتب تاع هاد لي فيديو وهذ لا
-06:12:02.760 كولابوراسيون كيفاش تكون راح نطلع لكم ا
-06:12:04.680 مارك
-06:12:06.240 ديجا كانت لونسيت كي ستدي في يوتيوب اللي
-06:12:08.798 نكونسيكم تقدروا تفرجوها س يوتيوب كندير
-06:12:11.558 واحد لو كاش النهار الاول هكا واحد 100
-06:12:14.558 كوموندوزيام 1000 ليزيطجيو اللي وصل ميم
-06:12:18.760 كوموند بار جور كانوا راسا هذا تاع لي
-06:12:21.558 فيديو اللي را نحكيو عليه اليوم اللي هو
-06:12:24.000 دي فيديو يكونوا اكبريزونطون تاع لامارك
-06:12:26.558 بون لاكيستيون الاولى كامل كيفاش نقدر
-06:12:28.600 نخير بون بروفيل ولا بون انفليونسور اللي
-06:12:31.040 يقدر يكون ريبريزونطون تاع لامارك تاعي
-06:12:33.440 ويقدر يعكس ليماج تاع لاارك تاعي اكزاكت
-06:12:36.280 كاين دي كونديسيون لازم تبعوهم باش
-06:12:38.120 ماطيحوش فيفليونسار غالط باسكو سي اذا
-06:12:40.638 طحتوا في انفليونسير غلط وبديتوا لا
-06:12:42.760 كولابوراسيون ولا بديتوا الخدمه يقدر يضر
-06:12:47.000 بزاف ليماج تاع لاارك تاعكم ولا ليماج تاع
-06:12:49.240 البرودوي تاعكم دونك سي ميو تبعوا هذ لي
-06:12:51.840 كونديسيون باش ماطيحوش في هذ الغلطه دونك
-06:12:54.798 ليكيب لا كونديسيون الاولى كامل سي لازمك
-06:12:56.760 تخير انفليونسور اللي يكون عنده علاقه
-06:12:59.360 بالبرودوي تاعك دونك الكونتون تاع بري في
-06:13:02.718 الدومين تاعك تاعك ولا في الدومين
-06:13:05.360 البرودوي تاعك دونك قبل ما تشوف ليزبوني
-06:13:08.440 هذاك لانفليونسور دونك لازمك تشوف فريمون
-06:13:11.520 اسكو الكونتوني تاع يقدر يعكس ليماج تاع
-06:13:14.360 لامارك تاعك ولا نو تقدر تخير بليزي شوا
-06:13:16.440 تاع ليزانفونسور ابي كونديسيون دزيام تبدا
-06:13:19.120 تفيلتريهم على حساب ليزابوني تاعهم و حساب
-06:13:21.360 لونجمون تاعهمكونديسيون طوازيام سي
-06:13:23.520 هذاكفلونسور يكون واجد باش يخدملك بليزور
-06:13:26.000 كرياتيف وبلي فيديو بيبليسيتير انت هنا
-06:13:29.240 لاطاش تاعك ولاول تاعك راح يكون راح
-06:13:32.320 تكسبليكي برودوي تاعك راح تكسبليكيله لا
-06:13:34.400 مارك تاعك كامل لي بيان في البرودويسك
-06:13:37.958 في نورمال كويع البرودوي انت راح تكون
-06:13:40.840 تعرف خير منه دونك لو رول تاعك مليح
-06:13:44.600 البرودوي تاعك ابي سخليه هويف
-06:13:48.120 لي فيديو اللي يخدم فوالا دونك ليكيب بعد
-06:13:50.638 ما شفنا كامل لي كونديسيون زهم يكونوا في
-06:13:53.200 البروفيل تخيرو راح نشوفوا ليزافونطاج بعد
-06:13:56.160 ما تخير بون بروفيل وتبدا تخدم معه
-06:13:59.200 لافونطاج الاول ليكيب
-06:14:01.680 لافونطج الاول ليكيب سك ماهوش را يكون
-06:14:03.320 عندكم ليميت في كرياتيف باسكو برانسيبال
-06:14:05.478 تاع هذاك سك راح يخدملك بليزور كرياتيف
-06:14:08.638 ببليزور اون ماركتينغ ببليزيور ايدي دونك
-06:14:11.958 ماهوش راح يكون عندك ليميت في لي كرياتيف
-06:14:14.520 وهذا افونطج كبير بزاف بزاف باسكو كل ما
-06:14:17.280 يكونوا لي فيديو كرياتيف وكل ما يكونوا
-06:14:19.760 فيديو يكونتيو راح يزيدوا لي فونت
-06:14:22.958 واوماتيكمون لا كولابوراسيون راح تكون وين
+[PARTIE 12/23 — 05:42:37 → 06:14:14]
+
+[05:42:37] راك وبين وتخدم بار سريتونس داكور نخليكم كونتاكت الكوميرسيال نخليه لكم تحت لافيديو هذه كونطاكتيوهم فوالا وهما يتهلا يتهلا فيكم قولوا لهم برك جينا من جهه رامي ولا من جهه دي سيسي وهما راح يتهلاو فيكم وراح يديركم دي بري سبيسيالك هذور لابروكسون يعني انت برودوي جيبي وين تخدموا لاكسون داكور درك كيفاش تسوق نعاود ندير خفيف راح تدخل جي بيتي تفتش لي بروبليم اللي كان فيزاير ليزونغل ماركتينغ لقينا ديجا ديزون ماركيتين شابين هاو هما وم بعد تحكم اونغل ماركيتين تشوف لالونت اللي تمشي يقوللك ديجا لهناشوااندا قالكمش توجور على سوليسيون سيرتو فيستريس عندك لاشغاندازيوم اوكي ابريمو راها تقدر انت هذا لالون كي تبيع فيونغل ماركتين وتشوف بلي الكوست طلعلك تبدلون ماركتين دوزيام تقدر انت تجي تخدم اونتي ستريس ينجحلك اونجل ماركت اخر نورمال نخدموه يخدم وتخرج كيفاش واعرين مليحه بزاف وعلاش يعرفوا يجوز كومبليون الحاجه الاولى ليكيبون لازم تفيس لازم تخدموا سي ولا كرياتيف معك ‏de contenu ما تبينوهشور
+
+[05:44:59] ما تبينوهشبرودوي في فيديو ديالكم شغل ما تبينوش بزاف يقدر يهضر عليه وهو هاز في يدو ولا يقدر يهضر عليه ديريكتومون الحاجه الثانيه ليكيب ايفيتيو الكابشن داكور نورمالمون كان فيديو تاع لي كرياتيف دي كومبليمونمونير فهمكم كيفاشديفاش تجوزوهم مليحكيب في اللاندين بيج تاعكم ما تكونوش اكريسيف يعني في السيت ويب تاعكم ما تقولوش ش توجور يساعد على ماشي يقضي على اوكي قلنا تحكم نورمالمون كان فيديويف كان كلش على هذا تحكم كومبليون كومبليمونمونير تاعكمل اشوااندا ولا سيلينيوم ولا سيلينيوم سيلينيوم سوي مليح سلينوم سيليوم جاني فيراسي برك سوميسون سيستير فيزاف شباب تحكم واذا عندك روحك لي كوندي كون تخدم دم راح تخدم بال بالكلوكن باش ما يبلوكيوكش كور ولا تخدم بيج تاعك تكون سوفت يعني ما تكونش اكريسيف كي تكون في الليد دونك انت ش راح دير قلنا عندنا بليز اون ماركتين اوكي في كل اونكل ماركتين عندك الليد وعندك الكونفرجن اوكي دير كريه دير س كريه سمارت بلوس وست كريه مانويل وهنايا دير 6 كر سمارت بلوس وست
+
+[05:47:04] كريه انا نروكوموندي في الكومبا ندير ان بيجي بين 30 حتى 40 دولار انا ندير 32 ما عندهاش معنى مي انا نحب ندير 32 دولار كل واحد قصيد ماديروش بيجي طالع بزاف سيو في الديبار ماديباسيوش دولار في التيست مليحه بجي بين هذا اوكي ابري شوفوا البجي على حساب البجي ديالكم انت باش تستي بزافسك هكذا كيدير اون ماركتين واحد فيه ليت كونفرجن 32 3 32 32 ديجا لهنا برك راك صار في واحد دولار غير في التيست اوكي دونك تقدر تنقص تقدر بليزور انا حكيلكم باش دير تيست صحيح وتيستو مليح اوكي هنا قناتيستيو باش نعرفوا شكون حمشي في البرودوي اسكو الليد ولا كونفرجن انا بيرسونشلي بزاف الليد كاين دي برومشي فيهم كونفرجن دونك ديجا لازم اسكو الليد ولافرجن ومن بعدها راح تيستي اسكو سمارت بلوس ولا المانوي دايور بلاك ملي تجي تشوفوا لافيديو هذ راح تكون خرجت اوبسيون اسمها سمارت بلوس 2.0 فوالا دبلي تيك توك درت معهم ديجا ريون وهضرنا على هذا لو برودوي حيخرج هذا راح يجمع بين هذ الزوج كابابل من تجي تشوفوا الفيديو ماراحش تلقاو كامل مان راح تلقاو غير سمارت بلوس لكن هي سمارت بلوس 2.0 اوكي دونك انت ما قلنا اون ماركتين عندك الليد وعندك الكونفرجن ابي تستي سي كرياتيف انت مايهمكش مان ولا سمارت بلوس انا نسمرت بلوس يعني نصحمارت بلوس اذا كونت تاعك منسر سيرفيس نصحمارت بلوس ودير فيهم 6 كرياتيف كرياتيف نوريكمش تخدموا بالكلوكين باش كفرج ونعطيكمش تخدموا فورم تاعكم باش مازك توكوزيف وتبلوك الفورم اوكي تخرج بزاف وتقلي كامل تقدر كل ماركتين
+
+[05:49:15] ديرون وحده ماشي لازم مي تقدر والطبقه التسكيليه تماع وهذه افضل طريقهين هي لانه كل ماركت راح يحكي مع اوكي هذا يحكي على هذا يحكي على هذا يحكي على حاجه هذك الفكره كومبليمونيمونير دك نوريكم كيفاش تخدمواسم براتيكم كيفاش تلونصيو تاعها سيت نيش نصح بها بزاف كفرت حجريكيب كونوا خدموا ريكلو لانه ما راهيش مربحه جدا راهيش ريسك تخدم في كومبليمونير دونك اخدم مع دي لابوراتوار نقولوا دي سوسيتي دكسون يكونوا اري من ليطا ويكون باين وشوفوازين تاعهمش مداير ما تخموش كبوري نسينا راح نعطيكم حاجه شوف احسبوا توجور توجور انتما حط رواحكم في الحاجه الاولى تحسب قداش اوكي احسبون احسب تحسب احسب احسب 30 الليد ش معنتها معنتها كي تجيب 100 كوموند راح تليفري 30 حسب المينيموم بوسيبل بدا اذا ليفريت اكثر حاجه مليحه اذا ريفريت قل راك مدير حسابها ديجا اوكي سي نقولوا حنايا باغ اكزومبل الكوست تاعنا راه دولار اللي هو كوست هذا هو كوست جينالمون اللي دور فيزاير تيك توك بلاك يكون قل نحكموا احنا كوست دولار اوكي راح تو سمبلون فوا اوكي دير فوا
+
+[05:51:20] فوا ثلاثه وعلاش فوا 3 ليكيب لانه انايا من 100 الليفري 30 اوكي تما كي ندير انايا 100 ق 30 نلقى 33 اوكي هنا نحسبوا بلاوا 3 لانه باكزومبل اذا انايا صرفت 200 دولار 200 دولار فوالا وجبت كي صفت 200 دولار جبت 100 اوردر فوالا ومن 100 اوردر ليفريت 30 اوردر يعني كي تحكم 200 قسمه 200 قسمه 30 راح تلقى بالتقريب 6 صفر فاص 6 فاص اوكي هنا باش نكون نقول ندير 33 بال راح تلقى نحسبوها بالككيكاتريس فوالا 200 قسمه 30 راح تلقى 6.60 60 200 نقسم 3.3 فوالا راح تقرب تقريب 6 راح تلقى بالتقريب 6 دولار كي تقسم على 33% اوكي يعني هنايا الكوست ريال الكوست تاع الليفري ماراهوش اثنين راهو سته اوكي يعني انت كي تبغي تحسبه من الاول راح دير 2 فوا 3 لاني انايا حسبت المعامل المعامل هو تو سامبلون عدد ليليت لي كوموند قسمه ديليفري اوكي هذه استيماسيون يعني بالتقريب في الجزائر يعني انا حنحسب باللي عندي شارج تاع 6 دولار بالتقريب بالتقريب ما على باليش ح تشوفوا الفيديو بالتقريب الدولار 1 دولار هو 250 دينار جزائري يعني 6 دولار راهي بالتقريب 150 الف اوكي فوالا راهي 15000 يعني ليكيب انتوما حق البيبلي سيتي راح ياكل واحد 150 اوكي نزيدوا نزيدوا لها
+
+[05:53:26] نقولوا 20000 حق الكونفيرماسيون وسويفي ون كل شي ونزيدوا لها لاليفريزون اكزومبل تنقص تنقص الكليون 20000 علىفريزون باش ما تجيش غاليه ونزيدوا البرودوي كومبليمون بري تاعهم جينالمون يدوروا بين 45000 بلاك 90 ولادي لا كونتيزواان تاع 60 يعني انا لهنا البرودوي را مسقلي ب 1500 ب 40 بلوس 60 هنا البرودوي راه مسقاملي فينال 250 يعني انايا نحط فائده فوق 250 نقدر نبيع على الاقل 350 حتى 450 يعني باش نخدم بفائده مليحه اوكي دونك ليكيب كابو يجيكم قلب تليفري قل احنا نحسب توجور في الماكسيم بوسيبل اذا ليفرينا اكثر ولا الكوس اقل راح تكون فائده لينا دك نعاودلكم الشرح في هذه الناس مافهموش باش تطير البرايسين تاعك لازم تحسب ليشارج تاعك اوكي ليشارج تاعك ش عندك عندك ثمن المنتج عندك الحق لاليفريزونفيما الحق الكونفيماسيون وسويفي زدت 20 الف انا دير فيها الروتور ولا دير فيها كش ما نقصت من ليفريزون يعني شار زايده اوكي والادس اللي كلالي واحد 150 يعني كلش جاني 250 اوكي جاني 250 كي جاني 250 انا سامبل راح نزيد على الاقل 100000 الف دينار الفائده حتى 2000 دينار ز نقدر نقدر نزيد 2000 دينار في الاول ننصحكم تحط 2000 دينار في الاول ومن بعدها تبدا تهبط فيلي بروموسيون اذا طلعلك الكوست حتى 350 دينار هكذا تخدم انس واذا هبطت الكوست راك في الفائده اكثر واذا
+
+[05:55:31] طلعطو د ليفريزون راك في الفائده اكثر لكن انت توجور تحسب على المينيموم بوسيبل اوكي تاع المينيموم المينيموم شحال لازم باه نخرج فيها على الاقل اوكي فوالا ليكيب هذه كانت لابارتي تاع كومبليمونير نورمالمون باذن الله ان شاء الله تكونوا فهمتوا فذاارتي خوتي راح نحكوا كيفاش ندير لاستراتيجي ماركيتين تاع كومبليمونير مفناش ندير بروكت ريسيرش والبرايسين نشوفوا كيفاش ندير لاستراتيجي ماركيتين يعني وشنو هما ليسوناليتي بيبك نخيروهم كيفاش نخدموا لي كرياتيف ليزون ماركيتينغ اكسيتيرا اكسيتيرا دونك بدون اطاله خلوكم مع عبد السلام يفهمكم كيف كيفاش دير لابارتي خوتي راح نحكوا على لو كومبليمونير وستراتيجي ماركيتينغ اللي لازم تندار باش الكومبليمون يمشي بطريقه شابه ماكم تشوفوا خوتي هذا الكومبليمون اللي خيرناه باش ندير لكمبيرونس تاع الكيستادي هذ تاع لافورماسيون ولونسيناه ومشا بطريقه سينما دونك بدون اطاله راح نوريكم كيفاش درناجي هذا الكومبليمون كومبليمونيس دونك فوالا المقلقينش سمبلون باش نخدموا يقولوا دي كرياتيف وستيجي ماركيتين اللي نقدروا نجيبوا بها دي كوموند افيك كو بار اش يكون هابط يعني الكوستعنا يكون هابط والفايده تكون طالعه لازم ندير واحد السيستيم خفيف اللي هما ليزون ماركيتين خوتي نخدموا على ليزونغل ماركيتين وعلى لي كرياتيف دونك ليزونغل ماركيتين سي كوا ليزونغل ماركيتين هما الزوايا التسويقيه اللي نقيسوا بها لي كليون تاعنا دونك على بالنا ما يقولوا هذا الكومبليمون اليمونتير هما يقيس العباد بزاف ديفيرون عباد كاين عباد ما يقولوا النساء رجال النساء اللي عندهم لامينوبوز اللي يدخلوا في هذاك السين تاع فوق 40 سنه كاين دي جون ما يقولوا لي سبورتيف كاين عباد ليزيتوديون كاين تما هذوما كاع ليزونغل ماركيتين انا باش نجيبهم نروح نقول اطيني ماركيتين كومبونس هو يقسمهم كيفاش ندير هذ الحاجه
+
+[05:57:38] ماركت كونيست اش نقول ماركيتينطينيون ماركيتين وليزون دونك ليزون ماركيتين ستورال ما يقولوا هنا ماجبنيش هنا اناجي بيتي ماجبنيش هنا عجبني هنا عجبني هنا الفوق هنا الفوق ما قنعنيش هنا ليزوديونس عجبني قالك لي بروفيسيونيل ستريتي ستريس او ترافاي تسما لعيبات اللي يخدموا في الخدمه عندهم ديدلاين تما ديطاشي يديروهم ليزيتديون لي سبورتيف لي بارون يعني البارون انا بارون واحد وعندي هذا الستراس يا اخو انا بارون دي ستراس الايامات الولدشي يرقد دونك من داك نضرب حبات منه صديش نحكيلكم خوتي عندك لو كونسومات بيان ا كاين عباد يحبوا ياخذواسالون يو مننا دونك انا نبروفوندي فيديونسكور بعد قالك ميساج سون ليزوانسي يقلقواس الليحبوا ينحيو لافاتيكحبوا عندهمخيسم لي ميساج ابري هذ ماسحقوهمش خوتي تسحقوا انتما بوكو بليز هما لي ميساج وليزوديونس فوالا خوتي انا مدير هذ الحاجه يعني نجيب ليزونغل ماركيتين تاعي وليزوديونس نقسمهم ابي واش ندير راح نخدم دي كرياتيف نخدم دي كرياتيف الحاجه الاولى خوتي لازم نعرفوا انواع كرياتيف كاين الكرياتيف اكلي البروجي سي بور موا خوتي انا بور دك نوريكم كل مرحله نوريكم وشنو هيشنو هو الاكلي وشنو هو البروشنو هوجي انا بور موا بور موا شوف هذا الاكلي هذا هو اللي يجيب ريزيلطا بزاف الاكلي هو الكرياتيف اللي ما فيه ني مونطاج ني والو يعني ملي تبدا بلاي وحتى الاخر ما تحبش دك نشوف اكزومبل زعما اوكي تكون مقلق ولا كاين ياماتش
+
+[05:59:44] ماراكش بصح البروبليم كو هذاك النهار اللي ما تكونش فيه بيان تخرجلك حاجه امبورون لازم نديرها الناس لازم تهضر معهم الشغل لازم تفرح قضيه شابه ما على باليش كاش خدمهش عفسه امبورون خدمه ضرب حبات موراها ساعه موراها ما عندك حتى مشكل في حياتك الهدوء طمانينه راح في الاعشاب في الاشواف 100 فوالا شريتيف هذا هو الاكلي الاكري كرياتيف كرياتيف يقول تما ملي تبدا بلاي تكوبي ما يجيش فيه مونطج يجي ديريكت سبوناني ماشي ك زعما فيستديو وكذا يعني تقدر تشوف هنا الجي سونطري تقدر تشوف الحومه تقدر تشوف تراب تقدر تشوف دروج مايهموش شغل سي با سبونتاني سبوناني هو اللي يجي بزاف وشنو باشدي لازم يقولوا كونديسيون الانسان اللي يكون يهضر يكون يهضر بلافيس هذا هو لا كوندي تكون تهضر بلافيونس دونك اذا جيت تهضر تقيل وكذا ما تصلحش بزاف تما العباد اللي يهضروا هكذا بلا كونفيونس سي فري بالك قلال شويه اللي يهضروا مع الكاميرا اليس بون انا واحد منهم الحمد لله ربي عطاني هذ الموهبه اي برودوي نقدر نبيعو في الدنيا مي انت اذا ما تقدرش دير هذ الحاجه تهضر بلا كونفيونس ورابيد نصحك تشوف اخر يديرها في بلاستيك دونك يقدر يكون دين ولا انفونس ولا تومون واحد سبون تعرفنا عباد هكذا دونك فوالا هذا لاديسيون الاولى لاديسيوني كيكون هذاك البنادم يحكي بلا كونفيونس لازمله انونغل ماركيتين بويسون انا هنا واش حكيت خوتي حكيت العباد اللي عندهمس مصحيت الوينين اون ماركتين قلت لهم قلت لهم سي اوكي تجوز يامات يكون مقلق كاع كاع نجوزوا يامات مقلقين بصح الصعيبه سيكو هذاك النهار اللي يكون مقلق يكون عندك حاجه تفريهم شغل تفريه قضيه من هنا من هنا فهمني تما هذاك النهار كيكون انت مقلق
+
+[06:01:48] ومدبريس وهذاك النهار تخرجلك حاجه امبورطون هنا يجي رول الكومبليمونير وتاخذ حباتلاكسيك وكلش فوالا اخوتي هذا برومي تمايب كريف وينر الاول نمبر ماكش خير منه يجيب ريزيلطا دوك في الكيستادي تشوفوا ليكيباني كاين البرو البرو صافا البرو بوكو بليس بور ليماجانيك ولكن يجيب ريزيلطاك ماشي ماي خوتي البروس مليح وحاجه المشكل عندك هنا 100 غلاك bienك تقدر دير ليطاج تاعك ما يلزم الحال فوالا قال اكشن عمر يوجي سيتي يوجي سي هذ يشريت كوننت هذ معنتها واحد يدلك الكرياتيف تاعك تاعك يقدر يبان يقدر ما يبانش ناخذ ان اكزومبل زعما اكزومبل هكذا الناس عندهم بروبليم دس على بها كاين هو كومبليمونير 100 valر باش نبعتون ديالك خوتي كرياتيفو خدمناهم في ساعه شوف درناهم في ساعه ماحيرش ساهلين بزاف يافدي ماطول عليه كان يبان هذا هو البرو هذا هو البرو سي >> باش دير هذا البرو لازملك ستديو يعنيدي ان ستديو دناج تو سامبلون ولا تما تكون حاجه هكذا شويه برو اوكي ابري با اكزومبل بالي تلفلكم تقولو لي وين ولا ما كاين با اكزومبل ليسباس ستديو تحوسوا عليه في انستغرام ولا كاين جاي في الجيزونطل تروح
+
+[06:03:51] يكريلك ليسباس هذا بك 600000 ولا وتعضر ويعطيلك ليزاكسيون تاعك هذا البرو البرو ملح ب ليماجوا سير كونفيون الكليون يقول تما هذا برو م قلتلكم توج خوتي الستيل الاول سبونطاني هو اللي يبيع بزاف باش تفهموا هذا لازم يكون بور ليماج ولكن لازم كاع يكون باش دير هذا الفورما برو شش لازملك لازملك ما يقولوا ان بيرسوناج يهضر با فورسيمون يكون يهضر بلا كونفيونس بزاف ما الاول ما تاع سبونتاني يكون يهضر نورمال يكون عندك ان سكريبت سكريبت هذاك التكست تكتب يجي فيه بروبليم سوليسيون اكشن ما البروبليم هنا ش قال مليح وحاجه المشكل عندك وهماسين هذا هو وهكال يلزم الحال فوالا هذول اكشن اذا هض بالفرنسوني انا قلت له بالعاني شغض فلاك وكلش ما يقولوا باش يكتب واحد سيرتان باسكو كاين عباد اللهغالب شغل كيشوفوا انسان يهضر بالفرونسي يديرو فيه كونفيونس تما شغلكروكيت انا ماشي نقصك خوتي مي فهمتوني كيفاش في التسويق في الماركيتين هو قال هو قال عمر فورمي باش تجيك لا كوموند انا قلتله تجيبها شويه بفرونسي باش تقيس هذك الكاتيغوري تاع العباد اللي يحبوا عباد يهضروا بفرونسي دونك هذا الكاتيغوري دوزيام اللي هو ما يقولوا البرو كاين اليو جي سي يو جي سي هو حاجه سبونتاني حاجه تقدر تجي هذه تقدر تعيط لها اوجي سي برك هذا ملامرك هو الكريتور ما يوجي
+
+[06:05:56] عندهم هو 100 خوتي تشوفوا هذا كريف هذا باشدي لازم تفيان هذ الاولى وديها حاجه خفيفه عندهم على 100 ديجن فيج تبدا فيزاج لازم لياسيون يعني كل لياسيونها اذا نركيو زعما الكرياتيف هذه اللي درتها هذيا ليكيب سي تكون مقلق ولا كاين مج >> هذه الاولى وهذه الدوزيام تشوفوا هذه الجي سونك الجي سونطر فيها سراس وحنا رانا عايشين في بلاصه تاع السراس سي او كي تكون سريسي ولايكون ياما دوزه مقلق العبسه العيانه كيكون عندك هذاك النهار عبس ونديرها خوتي لامبورطون تاع لي فارغياسيون حاجه بزاف بزاف امبورون راك تشوفوا بين الزوج وهد الزوج الفرق تاع الكوست الشاسع هذه جابت كوس بزاف شباب على هذيا تسما لو كان مادرتش انا الفارياسيون دوزيام لو كان ما نطيحش في كوست شباب تسما لازم كل حاجه ديرها فارياسيون تسما اكزومبل ما هذه وهذهيف كيف كيف برك هنا ليياسيون مش مبدل مبدل ليماجز هنا كيفاش ليماج هنا فوق المطرح وهنا فوق الحطب هذيا الاولى دوزيام سكريبت الهضره اللي
+
+[06:08:01] كان يهضر هنا كان يهضر هنا ماشي كيف كيف هذ فارياسيون اخرى تسم تلعبوا على لياسيون بدلوا ليزونغل فيزال وكلش هذو هما خوتي تو سامبلون ليزون ماركيتين لي كرياتيف سي برو يقولوا هنا عرفتين بيناتنا هي لازم تحط روحك بلاصلي باش تحصحكين روحك في بلاص هذاك السيد اللي يعاني بهذا البروبليمك زعما انا مستريسي نجوز ديس انا بور البروبليم كيكون مستريسي النهار عندي خدمه ولا راح نقصر ولا ننتسابي باكزومبل فهمتوني ليكيب شغل لونغل ماركيتين الوينر تاع هذا الكومبليمونير اذا ناخذوا ان كومبليمونير اخر باكزومبل واحد يعاون بالشيان نقدر نلقى اونجل ماركيتين وهذا اخر نقولوا تسما اكزومبل انا نسي نفهم هذوما لعيبات السمان وشنو هو البروبليم تاعهم الكبير اسكو البروبليم تاعهم الكبير سي كيلبسوا تريكوات ما يجيوهمش تما نسي نحط روحي في بلاصه هذاك السيد ونتيت ونشوف اللي يمشي بري فوالا مر ما تكملوا قلنا باللي الاكل لازمين اون البرو فيه سكريبت والمونطج ما اللي شفنا تاع يونس اللي كان يهضر دوك فيستوديو سكريبت مونطاج وهذ يو جي سي كرياتور بليس وين اون كيف كي تكملوا هذا فايز كاع واش ندير نروحوا نلونسيو الاد تاعنا ستراتيجي تاعنا دك نشوفوهم عندنا نتيستيو بالليد ونتيستيو بالكونفيرجن هنا في لابارتي تاع التستينغ راح نشوفوا كيف كيفاش ندير التستين تاعنا وشنو هما لاستراتيجي ناخد ابري خوتي في تيك توك ادخل قلت لك تقول لي دو يجي بزاف وثاني كاين واحد النقطه لازم اجوتيها راك تشوفوا هذا الكرياتيف هذوما اللي درناهم كاع ماشي هذوما لي كرياتيف اللي نلونسيو بهم هذوما لي كرياتيف اللي نخدموهم لازم نجوزوهم على السمفوني سمفوني هيوتي ما يقولواسيفك راح تزيد تفهموني خير وخير هذوتي ربي
+
+[06:10:08] يحفظكم نتلاقاي مورا فلابتي خوتي راح نحكوا كيفاش ندير لا بروديكسيون تاع كومبليمونير بيان سير ما تسحقش انه انت تكون عندك ايجزين ولا تنفيستي ملاير باش تحلزين نو تخدم غير في الواي لابل يعني كاين وايت لابل يعني شركه هي اللي ديرلك هذ الحاجه تخدملكومبليمون اللي راك حبه وديلك الباكاجين تاع يعني اللي راك حبه وسي بون يعنيك تشري عليهم جمله وهما يدير لابروديكسيون هذعيطولها الوايت لابل يعني لي مارك تاع العالم كاع ولاو يتلونساو بالوايت لابل الوايت لابل اللي لوننا به الكومبليمونير تاعنا نديرو فيها كونفيونس هي الوايت لابلسمها اورالي اورالي هذيا باش تنسكريفي فيها يعني نخليك الرابط فيديسكريبسيون تدخل عمر برك الفورمر الرابط دير لادوموند و بعد يكونطكتيوك باش يخدمولك الكونتيتي اللي حبيتها والكومبليمون اللي حبيته ف لابارتي خوتي راح نشوفوا كيف كيفاش نخدموا لي كرياتيف تاع لي كومبليمون اليمونتير بالسفوني دونك بدون اطاله خليكم مع سكرين ريكورد ليكيب بعد ما كملت لابارتي الاولى تاعبروديكسيون تاع لي كومبليمونير راح ندوزو لابارتي هذ وراح نديو مليح كيفاش تخدموا دي كرياتيف يكون عندكم مارك في كومبليمونير ولا راح تلونسيو مارك في كومبليمون فابيت ليكيب راح نبازي على واحد فيديو اللي هو لي فيديوون تاعك الحاجه الاولى ليكيب ش هواركش نقصد به سمبلون مارك هو انفون اللي راح يبزون لاك تاعك في سوسيو ماشي بلاسمون واحد ولا زوج فيلي ستوري ولا فيديو واحد ولا زوج ولا فيديو جي سي نو راح يكون ريبريزون على مارك اللي را يفتملك بليزور فيديو في مده طويله بيان سبيان س على حسب المفاهمه تاعكم وميم راح نجيو لابارتي تاع لانيكوسياسيون كيفاش تكون وكامل لي ديطاي هذو فوالا دونك ليكيب باش تفهموا اكزاكتب تاع هاد لي فيديو وهذ لا كولابوراسيون كيفاش تكون راح نطلع لكم ا مارك ديجا كانت لونسيت كي ستدي في يوتيوب اللي نكونسيكم تقدروا تفرجوها س يوتيوب كندير
+
+[06:12:11] واحد لو كاش النهار الاول هكا واحد 100 كوموندوزيام 1000 ليزيطجيو اللي وصل ميم كوموند بار جور كانوا راسا هذا تاع لي فيديو اللي را نحكيو عليه اليوم اللي هو دي فيديو يكونوا اكبريزونطون تاع لامارك بون لاكيستيون الاولى كامل كيفاش نقدر نخير بون بروفيل ولا بون انفليونسور اللي يقدر يكون ريبريزونطون تاع لامارك تاعي ويقدر يعكس ليماج تاع لاارك تاعي اكزاكت كاين دي كونديسيون لازم تبعوهم باش ماطيحوش فيفليونسار غالط باسكو سي اذا طحتوا في انفليونسير غلط وبديتوا لا كولابوراسيون ولا بديتوا الخدمه يقدر يضر بزاف ليماج تاع لاارك تاعكم ولا ليماج تاع البرودوي تاعكم دونك سي ميو تبعوا هذ لي كونديسيون باش ماطيحوش في هذ الغلطه دونك ليكيب لا كونديسيون الاولى كامل سي لازمك تخير انفليونسور اللي يكون عنده علاقه بالبرودوي تاعك دونك الكونتون تاع بري في الدومين تاعك تاعك ولا في الدومين البرودوي تاعك دونك قبل ما تشوف ليزبوني هذاك لانفليونسور دونك لازمك تشوف فريمون اسكو الكونتوني تاع يقدر يعكس ليماج تاع لامارك تاعك ولا نو تقدر تخير بليزي شوا تاع ليزانفونسور ابي كونديسيون دزيام تبدا تفيلتريهم على حساب ليزابوني تاعهم و حساب لونجمون تاعهمكونديسيون طوازيام سي هذاكفلونسور يكون واجد باش يخدملك بليزور كرياتيف وبلي فيديو بيبليسيتير انت هنا لاطاش تاعك ولاول تاعك راح يكون راح تكسبليكي برودوي تاعك راح تكسبليكيله لا مارك تاعك كامل لي بيان في البرودويسك في نورمال كويع البرودوي انت راح تكون تعرف خير منه دونك لو رول تاعك مليح البرودوي تاعك ابي سخليه هويف لي فيديو اللي يخدم فوالا دونك ليكيب بعد ما شفنا كامل لي كونديسيون زهم يكونوا في البروفيل تخيرو راح نشوفوا ليزافونطاج بعد ما تخير بون بروفيل وتبدا تخدم معه لافونطاج الاول ليكيب لافونطج الاول ليكيب سك ماهوش را يكون عندكم ليميت في كرياتيف باسكو برانسيبال تاع هذاك سك راح يخدملك بليزور كرياتيف ببليزور اون ماركتينغ ببليزيور ايدي دونك ماهوش راح يكون عندك ليميت في لي كرياتيف
+
+[06:14:14] وهذا افونطج كبير بزاف بزاف باسكو كل ما يكونوا لي فيديو كرياتيف وكل ما يكونوا فيديو يكونتيو راح يزيدوا لي فونت واوماتيكمون لا كولابوراسيون راح تكون وين دونك كل ما يزيدوا لي فونت كل ما يكون البروديكتور رابح فوالا ولافونطاج دوزيام ليكيب بيان س واحده من كونديسيون حكينا عليها سي لانفليونسور تكون عند اوديونس ديجا تبعو اوماتيكمون تقدر تونسي مع كلابوراسيون يكونوا في الادز ولا يكونوا ميم سير ستوري في انستغرام تيك توك هكا باش تقدر تبروفيتيونس هذاك دونك هذافونج دزيام لافونج ليكيب لي هوج كبير بزاف ليزفونسور يعرفوا بعضهم دونك يقدروا ولا يقدر هذاكفليونسور يكرييلك دي فيديو اللي يكونوا مع بليزي انفونسور وهذ الحاجه اللي راح تعطيلك بزاف بزاف لاكرياتيفيتي في فيديو تاعك وتعاون بزاف في ليزيلطا تاع الالس دونك ليكيب بعد ما شفنا كامل ليزافونطاج تاع هذا تاع لي فيديو راح نشوفوا لانيكوسياسيون كيفاش تكون مع ليزانفليونسور ولافليونسور اللي خيرت انا حبيت برك نزيد هذ لابارتي على جوج حاجات الحاجه الاولى لي جون اللي راهم حاسبين باللي هذ الحاجه كومبليكي ماهيش كومبليكي سيرتو فيلي كا اللي يكون عندك بون برودوي بلاك انت اللي راح تكون في بوافور اكثر منفليونسور الحاجه لانيكوسياسيون راح تكون على حسابك انت ولا حساب هو بيان سير مي ماكش دي كونديسيون اكزاكت زمكم تبعوهم ماشي زعما يكونزونطون تما لازم يكون بون تقدروا تفهموا وتخرجوا تسما مفهمه اللي تعدك انت وهو فوالا دونك نورمالمون ليكيب حكينا على كلش في تعلي فيديو كاينه حاجه برك حبيت نزيدها بون احنا علاش نخيروا انفليونسور ولا ميدسان ولا سبورتيف يكونزون مارك جينالمون هو يكون عنده اوديونس اون بليس يكون عنده هو كفوماسيون على هذاك الدومين انت بروكت ولاديكسيون ما تكونش عندك مي في تكون عندك كامل ليزانفماسيون على هذاك الدومين وتكون تميتريزي مليح هذاك الدومين وتكون انت
+
 [FIN PARTIE 12/23]
 ```
 
